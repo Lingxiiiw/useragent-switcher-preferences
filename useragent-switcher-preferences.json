@@ -1,0 +1,40 @@
+{
+  "blacklist": [],
+  "custom": {
+    "baidupcs.com": "pan.baidu.com",
+    "*": "useragent-for-all-hostnames"
+  },
+  "last-update": 1760762314307,
+  "mode": "custom",
+  "parser": {},
+  "popular-browsers": [
+    "Safari",
+    "Chrome",
+    "Firefox",
+    "Opera",
+    "Edge",
+    "Vivaldi"
+  ],
+  "popular-oss": [
+    "Windows",
+    "Mac OS",
+    "Linux",
+    "Chromium OS",
+    "Android"
+  ],
+  "protected": [
+    "google.com/recaptcha",
+    "gstatic.com/recaptcha",
+    "accounts.google.com",
+    "accounts.youtube.com",
+    "gitlab.com/users/sign_in",
+    "challenges.cloudflare.com"
+  ],
+  "remote-address": "https://raw.githubusercontent.com/Lingxiiiw/useragent-switcher-preferences/refs/heads/main/useragent-switcher-preferences.json",
+  "ua": "",
+  "user-styling": "",
+  "userAgentData": true,
+  "whitelist": [],
+  "json-guid": "44a51022-14fc-410c-b74a-c8dbf7d061d4",
+  "json-forced": false
+}
